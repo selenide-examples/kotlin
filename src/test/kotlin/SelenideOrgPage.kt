@@ -1,9 +1,9 @@
 import com.codeborne.selenide.Selectors.byText
 
 object SelenideOrgPage {
-  private val mainMenuPages get() = s(".main-menu-pages")
+  private val footerLinks get() = s(".site-footer")
 
   fun openPage(page: String) {
-    mainMenuPages.find(byText(page)).click()
+    footerLinks.find(byText(page)).click()
   }
 }
