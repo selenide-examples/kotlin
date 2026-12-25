@@ -6,7 +6,7 @@ group = 'org.selenide.examples'
 version = '1.0-SNAPSHOT'
 
 ext {
-  selenideVersion = "7.19.3"
+  selenideVersion = "7.19.4"
   kotlinVersion = "2.5.0"
   junitVersion = "6.1.3"
   slf4jVersion = "2.0.20"
